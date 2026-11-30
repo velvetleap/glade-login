@@ -11,7 +11,6 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       velvet-leap-glade-login
- * Domain Path:       /languages
  *
  * Copyright (C) 2026 Mattia Scudellaro
  *
@@ -32,16 +31,8 @@ define( 'VLGL_URL', plugin_dir_url( __FILE__ ) );
 
 require_once VLGL_DIR . 'includes/class-vlgl-settings.php';
 require_once VLGL_DIR . 'includes/class-vlgl-login.php';
-require_once VLGL_DIR . 'includes/class-vlgl-admin.php';
 
-/**
- * Load the bundled translations (Italian is included).
- */
-function vlgl_load_textdomain() {
-	// phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Bundled translations.
-	load_plugin_textdomain( 'velvet-leap-glade-login', false, dirname( plugin_basename( VLGL_FILE ) ) . '/languages' );
-}
-add_action( 'init', 'vlgl_load_textdomain' );
+// Translations come from translate.wordpress.org (WordPress 4.6 and later), so no text domain loader is needed here.
 
 /**
  * Boot the plugin.
@@ -49,6 +40,7 @@ add_action( 'init', 'vlgl_load_textdomain' );
 function vlgl_boot() {
 	( new VLGL_Login() )->register();
 	if ( is_admin() ) {
+		require_once VLGL_DIR . 'includes/class-vlgl-admin.php';
 		( new VLGL_Admin() )->register();
 	}
 }

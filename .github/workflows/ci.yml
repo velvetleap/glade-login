@@ -1,0 +1,74 @@
+name: CI
+
+# Runs on every pull request, on every change to main and on every branch Claude pushes (claude/<topic>), so the
+# checks are already there when the pull request opens by itself (see auto-pr.yml). The approve and release
+# branches are only triggers for approve.yml and release-on-approval.yml: nothing to check there.
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'claude/**'
+      - '!claude/approve-pr-*'
+      - '!claude/release-*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    name: Code and version checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer
+          coverage: none
+
+      - name: PHP syntax
+        run: find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l
+
+      - name: Install the code checker
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: WordPress coding standards (includes security and escaping)
+        run: vendor/bin/phpcs
+
+      - name: Shell scripts
+        run: shellcheck bin/*.sh
+
+      - name: The version number is the same everywhere
+        run: bash bin/check-versions.sh
+
+  plugin-check:
+    name: Plugin Check and zip
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write # lets Plugin Check post its summary as a comment on the pull request
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Build the plugin exactly as it will be published
+        run: bash bin/build.sh
+
+      # Same check as the Plugin Check screen in WordPress and the WordPress.org review.
+      - name: Plugin Check
+        uses: WordPress/plugin-check-action@v1
+        with:
+          build-dir: build/velvet-leap-glade-login
+
+      - name: Keep the zip of this change for testing
+        uses: actions/upload-artifact@v6
+        with:
+          name: velvet-leap-glade-login-zip
+          path: build/velvet-leap-glade-login.zip
+          retention-days: 14
