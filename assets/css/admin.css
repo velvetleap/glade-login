@@ -1,0 +1,155 @@
+.vlgl-wrap .vlgl-lead {
+	max-width: 62ch;
+	margin-top: 0;
+	font-size: 14px;
+}
+
+.vlgl-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 32px;
+	align-items: start;
+}
+
+@media (min-width: 1100px) {
+	.vlgl-layout {
+		grid-template-columns: minmax(0, 560px) minmax(360px, 1fr);
+	}
+
+	.vlgl-preview {
+		position: sticky;
+		top: 48px;
+	}
+}
+
+.vlgl-section {
+	margin: 0 0 8px;
+	padding: 4px 0 12px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.vlgl-section h2 {
+	margin: 12px 0 8px;
+	font-size: 15px;
+}
+
+.vlgl-options {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 10px;
+	margin: 0 0 12px;
+}
+
+.vlgl-option {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	padding: 10px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #fff;
+	cursor: pointer;
+}
+
+.vlgl-option:has(input:checked) {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.vlgl-option input {
+	margin-top: 3px;
+}
+
+.vlgl-option__body {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.vlgl-swatches {
+	display: flex;
+	height: 18px;
+	border-radius: 4px;
+	overflow: hidden;
+	border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.vlgl-swatches i {
+	flex: 1;
+}
+
+.vlgl-field {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}
+
+.vlgl-field > label {
+	flex: 0 0 170px;
+}
+
+.vlgl-range {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.vlgl-custom {
+	margin: 4px 0 8px;
+	padding: 4px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.vlgl-custom .wp-picker-container {
+	display: inline-block;
+}
+
+.vlgl-warning {
+	margin: 8px 0;
+}
+
+.vlgl-media {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 8px;
+}
+
+.vlgl-media__thumb {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 120px;
+	height: 64px;
+	border: 1px dashed #8c8f94;
+	border-radius: 6px;
+	background: #f6f7f7;
+	overflow: hidden;
+}
+
+.vlgl-media__thumb img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+}
+
+.vlgl-preview h2 {
+	margin: 0 0 8px;
+	font-size: 15px;
+}
+
+.vlgl-preview iframe {
+	display: block;
+	width: 100%;
+	height: 640px;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+}
+
+[hidden] {
+	display: none !important;
+}

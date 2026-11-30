@@ -1,0 +1,293 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Velvet Leap Glade Login 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/velvetleap/glade-login/issues\n"
+"POT-Creation-Date: 2026-11-29 20:19+0000\n"
+"PO-Revision-Date: 2026-11-29 20:19+0000\n"
+"Last-Translator: Mattia Scudellaro\n"
+"Language-Team: Velvet Leap\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: velvet-leap-glade-login\n"
+
+#: includes/class-vlgl-admin.php:32 includes/class-vlgl-admin.php:148
+msgid "Velvet Leap Glade Login"
+msgstr "Velvet Leap Glade Login"
+
+#: includes/class-vlgl-admin.php:33
+msgid "Glade Login"
+msgstr "Glade Login"
+
+#: includes/class-vlgl-admin.php:84
+msgid "Choose a logo"
+msgstr "Scegli un logo"
+
+#: includes/class-vlgl-admin.php:85
+msgid "Choose a background image"
+msgstr "Scegli un'immagine di sfondo"
+
+#: includes/class-vlgl-admin.php:86
+msgid "Use this image"
+msgstr "Usa questa immagine"
+
+#: includes/class-vlgl-admin.php:87
+msgid "The text color has low contrast against the background. Some visitors may find it hard to read."
+msgstr "Il colore del testo ha poco contrasto con lo sfondo. Alcuni visitatori potrebbero faticare a leggerlo."
+
+#: includes/class-vlgl-admin.php:88
+msgid "The button color has low contrast against the background."
+msgstr "Il colore del pulsante ha poco contrasto con lo sfondo."
+
+#: includes/class-vlgl-admin.php:89
+msgid "The link color has low contrast against the background."
+msgstr "Il colore dei link ha poco contrasto con lo sfondo."
+
+#: includes/class-vlgl-admin.php:90 includes/class-vlgl-admin.php:234 includes/class-vlgl-login.php:224
+msgid "Log in"
+msgstr "Accedi"
+
+#: includes/class-vlgl-admin.php:149
+msgid "A calm, minimalist login page with butterflies that flutter, rest and flee from your mouse or finger."
+msgstr "Una pagina di accesso calma e minimalista, con farfalle che volano, si posano e scappano dal mouse o dal dito."
+
+#: includes/class-vlgl-admin.php:156
+msgid "Style"
+msgstr "Stile"
+
+#: includes/class-vlgl-admin.php:159
+msgid "Line"
+msgstr "Linea"
+
+#: includes/class-vlgl-admin.php:159
+msgid "Light outlines, very minimal."
+msgstr "Contorni leggeri, molto minimale."
+
+#: includes/class-vlgl-admin.php:160
+msgid "Filled"
+msgstr "Pieno"
+
+#: includes/class-vlgl-admin.php:160
+msgid "Solid shapes in your two butterfly colors."
+msgstr "Forme piene nei due colori delle farfalle."
+
+#: includes/class-vlgl-admin.php:161
+msgid "Realistic"
+msgstr "Realistico"
+
+#: includes/class-vlgl-admin.php:161
+msgid "Four species with natural colors: monarch, swallowtail, blue morpho and red admiral."
+msgstr "Quattro specie con i colori naturali: monarca, macaone, morfo blu e vanessa atalanta."
+
+#: includes/class-vlgl-admin.php:167
+msgid "Butterflies"
+msgstr "Farfalle"
+
+#: includes/class-vlgl-admin.php:171
+msgid "Show animated butterflies"
+msgstr "Mostra le farfalle animate"
+
+#: includes/class-vlgl-admin.php:175
+msgid "How many"
+msgstr "Quante"
+
+#: includes/class-vlgl-admin.php:177
+msgid "Fewer are shown on small screens."
+msgstr "Sugli schermi piccoli ne vengono mostrate meno."
+
+#: includes/class-vlgl-admin.php:180
+msgid "Liveliness"
+msgstr "Vivacità"
+
+#: includes/class-vlgl-admin.php:182
+msgid "Calm"
+msgstr "Calme"
+
+#: includes/class-vlgl-admin.php:184
+msgid "Lively"
+msgstr "Vivaci"
+
+#: includes/class-vlgl-admin.php:190
+msgid "Colors"
+msgstr "Colori"
+
+#: includes/class-vlgl-admin.php:196
+msgid "Custom"
+msgstr "Personalizzato"
+
+#: includes/class-vlgl-admin.php:208
+msgid "In the Realistic style the butterflies keep their natural colors; the palette colors the page."
+msgstr "Nello stile Realistico le farfalle mantengono i loro colori naturali; la palette colora la pagina."
+
+#: includes/class-vlgl-admin.php:212
+msgid "Logo"
+msgstr "Logo"
+
+#: includes/class-vlgl-admin.php:216
+msgid "Choose logo"
+msgstr "Scegli il logo"
+
+#: includes/class-vlgl-admin.php:217 includes/class-vlgl-admin.php:276
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: includes/class-vlgl-admin.php:223
+msgid "If you do not choose one, the logo set in your theme is used."
+msgstr "Se non ne scegli uno, viene usato il logo impostato nel tema."
+
+#: includes/class-vlgl-admin.php:224
+msgid "If you do not choose one, no logo is shown."
+msgstr "Se non ne scegli uno, non viene mostrato nessun logo."
+
+#: includes/class-vlgl-admin.php:231
+msgid "Texts"
+msgstr "Testi"
+
+#: includes/class-vlgl-admin.php:233
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/class-vlgl-admin.php:237
+msgid "Welcome line"
+msgstr "Frase di benvenuto"
+
+#: includes/class-vlgl-admin.php:241
+msgid "Closing line"
+msgstr "Frase di chiusura"
+
+#: includes/class-vlgl-admin.php:244
+msgid "The closing line sits at the bottom of the page. Your privacy policy link, if you have one, is kept."
+msgstr "La frase di chiusura sta in fondo alla pagina. Il link all'informativa sulla privacy, se presente, resta visibile."
+
+#: includes/class-vlgl-admin.php:248
+msgid "Error message"
+msgstr "Messaggio di errore"
+
+#: includes/class-vlgl-admin.php:252
+msgid "Use one friendly message for wrong usernames and passwords"
+msgstr "Usa un solo messaggio gentile per nomi utente e password errati"
+
+#: includes/class-vlgl-admin.php:255
+msgid "WordPress normally tells visitors whether a username exists. A single generic message avoids giving that away."
+msgstr "Di solito WordPress dice ai visitatori se un nome utente esiste. Un unico messaggio generico evita di rivelarlo."
+
+#: includes/class-vlgl-admin.php:257
+msgid "Message"
+msgstr "Messaggio"
+
+#: includes/class-vlgl-admin.php:263 includes/class-vlgl-settings.php:108
+msgid "Background"
+msgstr "Sfondo"
+
+#: includes/class-vlgl-admin.php:266
+msgid "Plain color"
+msgstr "Colore pieno"
+
+#: includes/class-vlgl-admin.php:267
+msgid "Soft gradient"
+msgstr "Sfumatura morbida"
+
+#: includes/class-vlgl-admin.php:268
+msgid "Image"
+msgstr "Immagine"
+
+#: includes/class-vlgl-admin.php:275
+msgid "Choose image"
+msgstr "Scegli l'immagine"
+
+#: includes/class-vlgl-admin.php:279
+msgid "Veil over the image"
+msgstr "Velo sull'immagine"
+
+#: includes/class-vlgl-admin.php:285
+msgid "The veil uses your background color and keeps the form readable."
+msgstr "Il velo usa il colore di sfondo e mantiene leggibile il modulo."
+
+#: includes/class-vlgl-admin.php:292 includes/class-vlgl-admin.php:293 includes/class-vlgl-admin.php:341
+msgid "Preview"
+msgstr "Anteprima"
+
+#: includes/class-vlgl-admin.php:294
+msgid "Login page preview"
+msgstr "Anteprima della pagina di accesso"
+
+#: includes/class-vlgl-admin.php:295
+msgid "Changes appear here as you make them. Move the mouse over the preview to see the butterflies react. Remember to save."
+msgstr "Le modifiche compaiono qui mentre le fai. Muovi il mouse sull'anteprima per vedere come reagiscono le farfalle. Ricordati di salvare."
+
+#: includes/class-vlgl-admin.php:322
+msgid "You do not have permission to view this preview."
+msgstr "Non hai il permesso di vedere questa anteprima."
+
+#: includes/class-vlgl-admin.php:350
+msgid "Username or Email Address"
+msgstr "Nome utente o indirizzo email"
+
+#: includes/class-vlgl-admin.php:354
+msgid "Password"
+msgstr "Password"
+
+#: includes/class-vlgl-admin.php:361
+msgid "Remember Me"
+msgstr "Ricordami"
+
+#: includes/class-vlgl-admin.php:364
+msgid "Log In"
+msgstr "Accedi"
+
+#: includes/class-vlgl-admin.php:367
+msgid "Lost your password?"
+msgstr "Password dimenticata?"
+
+#. translators: %s: site name.
+#: includes/class-vlgl-admin.php:368
+#, php-format
+msgid "Go to %s"
+msgstr "Vai a %s"
+
+#: includes/class-vlgl-login.php:269
+msgid "Error:"
+msgstr "Errore:"
+
+#: includes/class-vlgl-login.php:279
+msgid "The details you entered are not correct. Please try again."
+msgstr "I dati inseriti non sono corretti. Riprova."
+
+#: includes/class-vlgl-settings.php:66
+msgid "Meadow"
+msgstr "Prato"
+
+#: includes/class-vlgl-settings.php:77
+msgid "Night"
+msgstr "Notte"
+
+#: includes/class-vlgl-settings.php:88
+msgid "Sage"
+msgstr "Salvia"
+
+#: includes/class-vlgl-settings.php:109
+msgid "Text"
+msgstr "Testo"
+
+#: includes/class-vlgl-settings.php:110
+msgid "Button"
+msgstr "Pulsante"
+
+#: includes/class-vlgl-settings.php:111
+msgid "Links"
+msgstr "Link"
+
+#: includes/class-vlgl-settings.php:112
+msgid "Butterflies (main color)"
+msgstr "Farfalle (colore principale)"
+
+#: includes/class-vlgl-settings.php:113
+msgid "Butterflies (second color)"
+msgstr "Farfalle (secondo colore)"
+
+#: velvet-leap-glade-login.php:65
+msgid "Settings"
+msgstr "Impostazioni"

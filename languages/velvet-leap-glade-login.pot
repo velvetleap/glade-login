@@ -1,0 +1,291 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Velvet Leap Glade Login 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/velvetleap/glade-login/issues\n"
+"POT-Creation-Date: 2026-11-29 20:19+0000\n"
+"PO-Revision-Date: 2026-11-29 20:19+0000\n"
+"Last-Translator: Mattia Scudellaro\n"
+"Language-Team: Velvet Leap\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: velvet-leap-glade-login\n"
+
+#: includes/class-vlgl-admin.php:32 includes/class-vlgl-admin.php:148
+msgid "Velvet Leap Glade Login"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:33
+msgid "Glade Login"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:84
+msgid "Choose a logo"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:85
+msgid "Choose a background image"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:86
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:87
+msgid "The text color has low contrast against the background. Some visitors may find it hard to read."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:88
+msgid "The button color has low contrast against the background."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:89
+msgid "The link color has low contrast against the background."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:90 includes/class-vlgl-admin.php:234 includes/class-vlgl-login.php:224
+msgid "Log in"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:149
+msgid "A calm, minimalist login page with butterflies that flutter, rest and flee from your mouse or finger."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:156
+msgid "Style"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:159
+msgid "Line"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:159
+msgid "Light outlines, very minimal."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:160
+msgid "Filled"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:160
+msgid "Solid shapes in your two butterfly colors."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:161
+msgid "Realistic"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:161
+msgid "Four species with natural colors: monarch, swallowtail, blue morpho and red admiral."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:167
+msgid "Butterflies"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:171
+msgid "Show animated butterflies"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:175
+msgid "How many"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:177
+msgid "Fewer are shown on small screens."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:180
+msgid "Liveliness"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:182
+msgid "Calm"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:184
+msgid "Lively"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:190
+msgid "Colors"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:196
+msgid "Custom"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:208
+msgid "In the Realistic style the butterflies keep their natural colors; the palette colors the page."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:212
+msgid "Logo"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:216
+msgid "Choose logo"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:217 includes/class-vlgl-admin.php:276
+msgid "Remove"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:223
+msgid "If you do not choose one, the logo set in your theme is used."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:224
+msgid "If you do not choose one, no logo is shown."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:231
+msgid "Texts"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:233
+msgid "Title"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:237
+msgid "Welcome line"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:241
+msgid "Closing line"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:244
+msgid "The closing line sits at the bottom of the page. Your privacy policy link, if you have one, is kept."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:248
+msgid "Error message"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:252
+msgid "Use one friendly message for wrong usernames and passwords"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:255
+msgid "WordPress normally tells visitors whether a username exists. A single generic message avoids giving that away."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:257
+msgid "Message"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:263 includes/class-vlgl-settings.php:108
+msgid "Background"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:266
+msgid "Plain color"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:267
+msgid "Soft gradient"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:268
+msgid "Image"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:275
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:279
+msgid "Veil over the image"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:285
+msgid "The veil uses your background color and keeps the form readable."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:292 includes/class-vlgl-admin.php:293 includes/class-vlgl-admin.php:341
+msgid "Preview"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:294
+msgid "Login page preview"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:295
+msgid "Changes appear here as you make them. Move the mouse over the preview to see the butterflies react. Remember to save."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:322
+msgid "You do not have permission to view this preview."
+msgstr ""
+
+#: includes/class-vlgl-admin.php:350
+msgid "Username or Email Address"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:354
+msgid "Password"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:361
+msgid "Remember Me"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:364
+msgid "Log In"
+msgstr ""
+
+#: includes/class-vlgl-admin.php:367
+msgid "Lost your password?"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-vlgl-admin.php:368
+#, php-format
+msgid "Go to %s"
+msgstr ""
+
+#: includes/class-vlgl-login.php:269
+msgid "Error:"
+msgstr ""
+
+#: includes/class-vlgl-login.php:279
+msgid "The details you entered are not correct. Please try again."
+msgstr ""
+
+#: includes/class-vlgl-settings.php:66
+msgid "Meadow"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:77
+msgid "Night"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:88
+msgid "Sage"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:109
+msgid "Text"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:110
+msgid "Button"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:111
+msgid "Links"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:112
+msgid "Butterflies (main color)"
+msgstr ""
+
+#: includes/class-vlgl-settings.php:113
+msgid "Butterflies (second color)"
+msgstr ""
+
+#: velvet-leap-glade-login.php:65
+msgid "Settings"
+msgstr ""
