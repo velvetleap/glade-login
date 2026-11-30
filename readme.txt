@@ -44,7 +44,7 @@ Everything is set from one page: **Settings > Glade Login**. A live preview show
 * Visitors who ask their device for reduced motion see still butterflies.
 * The butterflies are hidden from screen readers and never block clicks or taps.
 * Fewer butterflies are shown on small screens.
-* Translations: English and Italian are included.
+* Ready for translation, with the source strings in English.
 
 == Installation ==
 

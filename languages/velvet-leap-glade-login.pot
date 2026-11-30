@@ -1,16 +1,22 @@
-#
+# Velvet Leap Glade Login
+# Copyright (C) 2026 Mattia Scudellaro
+# This file is distributed under the same license as the Velvet Leap Glade Login plugin (GPL-2.0-or-later).
 msgid ""
 msgstr ""
 "Project-Id-Version: Velvet Leap Glade Login 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/velvetleap/glade-login/issues\n"
-"POT-Creation-Date: 2026-11-29 20:19+0000\n"
-"PO-Revision-Date: 2026-11-29 20:19+0000\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"PO-Revision-Date: 2026-11-30 00:00+0000\n"
 "Last-Translator: Mattia Scudellaro\n"
 "Language-Team: Velvet Leap\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Domain: velvet-leap-glade-login\n"
+
+#: velvet-leap-glade-login.php:57
+msgid "Settings"
+msgstr ""
 
 #: includes/class-vlgl-admin.php:32 includes/class-vlgl-admin.php:148
 msgid "Velvet Leap Glade Login"
@@ -284,8 +290,4 @@ msgstr ""
 
 #: includes/class-vlgl-settings.php:113
 msgid "Butterflies (second color)"
-msgstr ""
-
-#: velvet-leap-glade-login.php:65
-msgid "Settings"
 msgstr ""
