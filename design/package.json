@@ -1,0 +1,8 @@
+{
+  "name": "glade-login-design",
+  "private": true,
+  "description": "Font used to draw the WordPress.org images (make_images.py). Not shipped with the plugin.",
+  "devDependencies": {
+    "@fontsource/lora": "5.3.0"
+  }
+}
