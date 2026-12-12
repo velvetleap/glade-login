@@ -26,7 +26,7 @@ Part of the [Velvet Leap](https://github.com/velvetleap) plugins.
 
 ## Requirements
 
-WordPress 6.0 or later, PHP 7.4 or later. Tested up to WordPress 7.1.
+WordPress 6.0 or later, PHP 7.4 or later. Tested up to WordPress 7.2.
 
 ## Installation
 
