@@ -37,8 +37,11 @@ jobs:
           [[ "$head" == claude/* ]]  || { echo "::error::Only branches named claude/<topic> are merged this way."; exit 1; }
           [ "$sha" = "$GITHUB_SHA" ] || { echo "::error::The pull request changed after it was approved (head $sha, approved $GITHUB_SHA)."; exit 1; }
 
+          # A push to a branch that already has a pull request starts CI twice (push and pull_request); the
+          # concurrency rule cancels the older run, and its cancelled check stays on the commit. Only the most
+          # recent run of each check counts, so a superseded, cancelled duplicate does not block the merge.
           runs=$(gh api "repos/$GITHUB_REPOSITORY/commits/$sha/check-runs?filter=latest&per_page=100" \
-                 | jq --arg self "$SELF" '[.check_runs[] | select(.name != $self)]')
+                 | jq --arg self "$SELF" '[.check_runs[] | select(.name != $self)] | group_by(.name) | map(max_by(.started_at))')
           total=$(jq 'length' <<<"$runs")
           bad=$(jq '[.[] | select(.status != "completed" or (.conclusion | IN("success","skipped","neutral") | not))] | length' <<<"$runs")
           [ "$total" -gt 0 ] || { echo "::error::No check has run on this commit yet."; exit 1; }
